@@ -1,5 +1,5 @@
 name: Upload PHP Builds
-run-name: ${{ inputs.staging && 'Stage PHP build' || format('Upload PHP builds for {0}', inputs.php-version) }}
+run-name: ${{ inputs.staging && 'Stage PHP builds' || 'Upload PHP builds' }} ${{ format('for {0}', inputs.php-version) }}
 on:
   workflow_dispatch:
     inputs:
